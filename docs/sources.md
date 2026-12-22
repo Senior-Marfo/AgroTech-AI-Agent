@@ -7,8 +7,3 @@ Related work (see proposal section 2):
 4. Ayisi-Nyarko, Masambuka-Kanchewa & Yakubu (2024). E-extension services prospects in Ghana. Heliyon 10, e26058.
 5. Abdulai (2024). Are rural smallholders ready for agricultural digitalization? In Chowdhury & Gow (Eds.), Digital communication for agricultural and rural development. Routledge.
 
-Rule sources (data/README.md): Nkakwa et al. (2007), Ghana J. Agric. Sci. 40, 177-184; FAO banana crop information page.
-
-Previous maize sources (Abdulsalami & Akinsanya 2018; IITA maize guide) were removed when the project moved to plantain.
-
-Note: "AgroTech" in source 3 is a Grameen Foundation platform. This team's name is unrelated.
