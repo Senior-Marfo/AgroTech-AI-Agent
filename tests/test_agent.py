@@ -79,10 +79,16 @@ STAGE_TASKS = [
 ]
 
 
+# No validated source yet: these tasks must be referred, not advised.
+UNSOURCED = {"R-CLEAR-01", "R-HOLES-01", "R-HUMUS-01", "R-FLOWER-01", "R-HARVEST-01",
+             "R-SOCKET-HARVEST-01"}
+
+
 def test_every_stage_task_has_a_rule():
     for stage, observation, rule_id in STAGE_TASKS:
         d = agent.decide(case(stage=stage, observation=observation))
-        assert d.action == RECOMMEND and d.rule_ids[0] == rule_id, (stage, observation)
+        expected = REFER if rule_id in UNSOURCED else RECOMMEND
+        assert d.action == expected and d.rule_ids[0] == rule_id, (stage, observation)
 
 
 def test_all_five_stages_are_covered_by_tasks():
