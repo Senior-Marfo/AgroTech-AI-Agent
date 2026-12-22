@@ -2,7 +2,7 @@ Execution record, 22 December 2026
 
 $ python3 -m pytest -q -p no:cacheprovider
 ......................                                                   [100%]
-22 passed in 0.04s
+22 passed in 0.05s
 
 $ python3 evaluation/generate_scenarios.py
 Wrote 30 dev scenarios to evaluation/dev_inputs.csv
@@ -17,10 +17,10 @@ PASS  Baseline code reads no evaluation file
 PASS  Inputs regenerate exactly from seed 313
 PASS  Input files match frozen hashes
 
-$ python3 evaluation/run_baseline.py --labels ../test_labels.csv
+$ python3 evaluation/run_baseline.py --labels evaluation/test_labels.csv
 hash ok  test_inputs.csv  b6343edc2c43bad144d76fecd29670b999c727a6674a447488aea7368d0a3bc6
 hash ok  test_labels.csv  157001d5386efa19765fad36a5319ba44d25a97172c5f72c80caa8d2df53cb9d
-Python 3.13.18 | B0 ran 60 test cases, mean 0.0029 ms per case
+Python 3.13.18 | B0 ran 60 test cases, mean 0.0031 ms per case
 {
   "system": "B0",
   "action_and_key_step": {

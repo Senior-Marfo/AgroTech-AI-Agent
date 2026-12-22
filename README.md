@@ -40,7 +40,7 @@ PYTHONPATH=src python -m agro_agent.cli examples/case_ambiguous.json
 PYTHONPATH=src python -m agro_agent.cli examples/case_failure.json
 python evaluation/generate_scenarios.py   # frozen inputs (seed 313)
 python evaluation/leakage_check.py
-python evaluation/run_baseline.py          # add --labels test_labels.csv to score
+python evaluation/run_baseline.py          # add --labels evaluation/test_labels.csv to score
 ```
 
 The three example cases are the normal, ambiguous and failure traces that will be extended into

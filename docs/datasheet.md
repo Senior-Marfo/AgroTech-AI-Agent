@@ -17,7 +17,7 @@ observation. `category` and `subtype` are analysis tags and are never passed to 
 stage. Soil water 10-100 %, temperature 22-42 C, rainfall and observation drawn from fixed lists.
 
 **Labels.** Provisional: `docs/labelling_guide.md` applied by script. Not yet independently labelled by two
-members. Held outside the public repository; SHA-256 in `evaluation/FROZEN.sha256`.
+members. Stored in `evaluation/`; SHA-256 in `evaluation/FROZEN.sha256`.
 
 **Not covered.** Several observations at once, sensor error, local-language input, seasons, regions,
 cultivars, real farmer reports.
