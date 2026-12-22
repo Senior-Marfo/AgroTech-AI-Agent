@@ -28,7 +28,7 @@ Maize and other crops are out of scope (`REJECT`).
 - `B0` (`src/agro_agent/baseline.py`): independent single-threshold alerts, no abstention.
 - `P1` (`src/agro_agent/agent.py`): stage-aware rules, priority ranking, clarify/refer/reject.
   Rules live in `src/agro_agent/rules.json`; each names its source or is marked as a safeguard or default rule. B0 cut-offs (65 % available soil water,
-  38 C) come from the FAO banana page, used as a proxy for plantain.
+  38 C) are team assumptions, not taken from a plantain source.
 
 ## Setup and run
 Python 3.10+ is enough; the agent uses only the standard library.

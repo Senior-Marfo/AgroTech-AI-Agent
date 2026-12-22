@@ -9,7 +9,7 @@
       "when": {"stage": ["nurturing"], "rainfall_7d": ["none"]},
       "action": "RECOMMEND",
       "message": "No rain was reported this week. If the rains fail, water the plantain. A sourced soil-moisture cut-off is not yet available, so check the soil and ask your extension officer if unsure.",
-      "source": "FAO crop information: Banana (frequent water supply; water deficit affects growth and fruit filling)"
+      "source": "Akinro et al. (2012), J. Eng. Sci. Technol. Rev. 5(1), 19-25 (plantain is very sensitive to soil water shortage)"
     },
     {
       "id": "R-WATER-SOCKET-01",
@@ -18,7 +18,7 @@
       "when": {"stage": ["socket_replacement"], "rainfall_7d": ["none"]},
       "action": "RECOMMEND",
       "message": "No rain was reported this week. Make sure the root system of the plantain stand and the new sockets are watered.",
-      "source": "FAO crop information: Banana (frequent water supply)"
+      "source": "Team farmer task (watering the root system); Akinro et al. (2012), J. Eng. Sci. Technol. Rev. 5(1), 19-25 (plantain is very sensitive to soil water shortage)"
     },
     {
       "id": "R-WEEVIL-01",
@@ -125,8 +125,8 @@
       "priority": 4,
       "when": {"stage": ["socket_replacement"], "observation": ["sockets_available"]},
       "action": "RECOMMEND",
-      "message": "Propagate the sockets. Keep one or two to carry the next crop and remove the extra ones.",
-      "source": "FAO crop information: Banana (suckers removed except one or two for the ratoon crop)"
+      "message": "Propagate the sockets. Keep the tallest sucker to carry the next crop and remove the extra ones.",
+      "source": "Swennen (1990), IITA plantain reference manual, pp. 2, 20 (keep the tallest sucker as ratoon)"
     },
     {
       "id": "R-SOCKET-HARVEST-01",
