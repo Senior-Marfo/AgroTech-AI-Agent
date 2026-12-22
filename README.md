@@ -20,13 +20,14 @@ Socket = sucker used as planting material. The rule base (`src/agro_agent/rules.
 | `harvesting` | Flowering of plantain; monitoring of flowers; harvesting of matured plantain |
 | `socket_replacement` | Cutting down the stalk of harvested plantain; watering the root system; propagation of sockets; harvesting of sockets |
 
-Rules marked "citation pending" in `rules.json` come from the team's task list and still need a source.
+Land clearing, planting holes, humus, flowering, bunch harvest and socket harvest have no validated source yet,
+so the agent refers them to an extension officer.
 Maize and other crops are out of scope (`REJECT`).
 
 ## Compare
 - `B0` (`src/agro_agent/baseline.py`): independent single-threshold alerts, no abstention.
 - `P1` (`src/agro_agent/agent.py`): stage-aware rules, priority ranking, clarify/refer/reject.
-  Rules live in `src/agro_agent/rules.json`; each cites its source. B0 cut-offs (65 % available soil water,
+  Rules live in `src/agro_agent/rules.json`; each names its source or is marked as a safeguard or default rule. B0 cut-offs (65 % available soil water,
   38 C) come from the FAO banana page, used as a proxy for plantain.
 
 ## Setup and run

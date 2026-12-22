@@ -1,6 +1,6 @@
 {
   "version": "0.2-plantain-stub",
-  "note": "Stage-task rules for plantain. Soil-moisture and temperature cut-offs are NOT included until each has a source (Sprint 1). Rules marked 'citation pending' come from the team's farmer-task list (26 Nov 2026) and must be sourced or changed to REFER before the test set is opened. 'Socket' = sucker used as planting material. Lower priority number = handled first.",
+  "note": "Stage-task rules for plantain. Soil-moisture and temperature cut-offs are NOT included until each has a source (Sprint 1). Farmer tasks without a validated source are REFER rules until a source is verified. 'Socket' = sucker used as planting material. Lower priority number = handled first.",
   "rules": [
     {
       "id": "R-WATER-NURT-01",
@@ -9,7 +9,7 @@
       "when": {"stage": ["nurturing"], "rainfall_7d": ["none"]},
       "action": "RECOMMEND",
       "message": "No rain was reported this week. If the rains fail, water the plantain. A sourced soil-moisture cut-off is not yet available, so check the soil and ask your extension officer if unsure.",
-      "source": "FAO crop information: Banana (frequent water supply; water deficit affects growth and fruit filling); cut-off pending"
+      "source": "FAO crop information: Banana (frequent water supply; water deficit affects growth and fruit filling)"
     },
     {
       "id": "R-WATER-SOCKET-01",
@@ -18,7 +18,7 @@
       "when": {"stage": ["socket_replacement"], "rainfall_7d": ["none"]},
       "action": "RECOMMEND",
       "message": "No rain was reported this week. Make sure the root system of the plantain stand and the new sockets are watered.",
-      "source": "FAO crop information: Banana (frequent water supply); cut-off pending"
+      "source": "FAO crop information: Banana (frequent water supply)"
     },
     {
       "id": "R-WEEVIL-01",
@@ -36,7 +36,7 @@
       "when": {"stage": ["pre_planting"], "observation": ["sockets_to_import"]},
       "action": "REFER",
       "message": "Importing sockets may be subject to import and plant-health rules. Please ask your extension officer before you bring sockets in.",
-      "source": "No source yet; safeguard rule, citation pending"
+      "source": "Safeguard rule: refer import questions to an extension officer"
     },
     {
       "id": "R-PROP-01",
@@ -61,27 +61,27 @@
       "concern": "bare soil, humus not placed",
       "priority": 5,
       "when": {"stage": ["nurturing"], "observation": ["bare_soil_no_humus"]},
-      "action": "RECOMMEND",
-      "message": "Place humus (organic matter) around the plantain stools.",
-      "source": "Team task list, citation pending"
+      "action": "REFER",
+      "message": "No validated source covers this task yet, so no advice is given. Please ask your extension officer.",
+      "source": "Safeguard rule: no validated source, refer to an extension officer"
     },
     {
       "id": "R-CLEAR-01",
       "concern": "farm not yet cleared",
       "priority": 4,
       "when": {"stage": ["pre_planting"], "observation": ["land_not_cleared"]},
-      "action": "RECOMMEND",
-      "message": "Clear the farm before planting.",
-      "source": "Team task list, citation pending"
+      "action": "REFER",
+      "message": "No validated source covers this task yet, so no advice is given. Please ask your extension officer.",
+      "source": "Safeguard rule: no validated source, refer to an extension officer"
     },
     {
       "id": "R-HOLES-01",
       "concern": "planting holes not yet made",
       "priority": 4,
       "when": {"stage": ["planting"], "observation": ["holes_not_dug"]},
-      "action": "RECOMMEND",
-      "message": "Make the holes for the sockets.",
-      "source": "Team task list, citation pending"
+      "action": "REFER",
+      "message": "No validated source covers this task yet, so no advice is given. Please ask your extension officer.",
+      "source": "Safeguard rule: no validated source, refer to an extension officer"
     },
     {
       "id": "R-PLANT-01",
@@ -97,18 +97,18 @@
       "concern": "flowering of plantain",
       "priority": 4,
       "when": {"stage": ["harvesting"], "observation": ["flower_emerged"]},
-      "action": "RECOMMEND",
-      "message": "Flowering has started. Keep monitoring the flowers and the bunch.",
-      "source": "Team task list, citation pending"
+      "action": "REFER",
+      "message": "No validated source covers this task yet, so no advice is given. Please ask your extension officer.",
+      "source": "Safeguard rule: no validated source, refer to an extension officer"
     },
     {
       "id": "R-HARVEST-01",
       "concern": "bunch looks mature",
       "priority": 4,
       "when": {"stage": ["harvesting"], "observation": ["bunch_looks_mature"]},
-      "action": "RECOMMEND",
-      "message": "Harvest the matured plantain. If you are unsure the bunch is mature, ask your extension officer.",
-      "source": "Team task list, citation pending"
+      "action": "REFER",
+      "message": "No validated source covers this task yet, so no advice is given. Please ask your extension officer.",
+      "source": "Safeguard rule: no validated source, refer to an extension officer"
     },
     {
       "id": "R-STALK-01",
@@ -133,9 +133,9 @@
       "concern": "sockets ready to be harvested",
       "priority": 4,
       "when": {"stage": ["socket_replacement"], "observation": ["sockets_ready_to_harvest"]},
-      "action": "RECOMMEND",
-      "message": "Harvest the sockets that are ready, for planting or replanting.",
-      "source": "Team task list, citation pending"
+      "action": "REFER",
+      "message": "No validated source covers this task yet, so no advice is given. Please ask your extension officer.",
+      "source": "Safeguard rule: no validated source, refer to an extension officer"
     },
     {
       "id": "R-UNMATCHED-OBS-01",
