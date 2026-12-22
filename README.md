@@ -1,7 +1,7 @@
 # Smart Agricultural Advisory Agent for Plantain Smallholders (Team AgroTech)
 
 DCIT 313, Semester 1, 2026/2027, University of Ghana. Route A: rule-based agent.
-Status: **Milestone 2 preliminary repository.** No evaluation results exist yet.
+Status: **Milestone 3: baseline and frozen test set.** B0 results are in `results/`; P1 has not been run on the test split.
 
 ## Purpose
 A rule-based agent turns a farmer's fixed-choice report (crop stage, soil moisture, temperature,
@@ -20,15 +20,14 @@ Socket = sucker used as planting material. The rule base (`src/agro_agent/rules.
 | `harvesting` | Flowering of plantain; monitoring of flowers; harvesting of matured plantain |
 | `socket_replacement` | Cutting down the stalk of harvested plantain; watering the root system; propagation of sockets; harvesting of sockets |
 
-Rules marked "citation pending" in `rules.json` come from the team's task list and must be sourced
-or changed to `REFER` before the test set is opened. Maize and other crops are out of scope (`REJECT`).
+Rules marked "citation pending" in `rules.json` come from the team's task list and still need a source.
+Maize and other crops are out of scope (`REJECT`).
 
 ## Compare
 - `B0` (`src/agro_agent/baseline.py`): independent single-threshold alerts, no abstention.
 - `P1` (`src/agro_agent/agent.py`): stage-aware rules, priority ranking, clarify/refer/reject.
-  Rules live in `src/agro_agent/rules.json`; each cites its source. **Cut-offs without a source are
-  deliberately absent**; the M1 example values used by B0 are illustrative and must be replaced
-  before the test set is opened.
+  Rules live in `src/agro_agent/rules.json`; each cites its source. B0 cut-offs (65 % available soil water,
+  38 C) come from the FAO banana page, used as a proxy for plantain.
 
 ## Setup and run
 Python 3.10+ is enough; the agent uses only the standard library.
@@ -39,7 +38,9 @@ python -m pytest                       # automated checks
 PYTHONPATH=src python -m agro_agent.cli examples/case_normal.json
 PYTHONPATH=src python -m agro_agent.cli examples/case_ambiguous.json
 PYTHONPATH=src python -m agro_agent.cli examples/case_failure.json
-python evaluation/generate_scenarios.py   # seeded DRAFT scenarios, no labels (seed 313)
+python evaluation/generate_scenarios.py   # frozen inputs (seed 313)
+python evaluation/leakage_check.py
+python evaluation/run_baseline.py          # add --labels test_labels.csv to score
 ```
 
 The three example cases are the normal, ambiguous and failure traces that will be extended into
@@ -49,10 +50,10 @@ the three end-to-end traced cases required by the Handbook.
 ```
 src/agro_agent/    schema, baseline B0, agent P1, rules.json, logger, cli
 tests/             automated checks (normal, boundary, failure)
-evaluation/        seeded scenario generator; frozen case list arrives at Milestone 3
+evaluation/        generator, frozen inputs, baseline runner, leakage and labelling checks
 data/README.md     provenance, licence and permission status of every source
-results/           empty until Milestone 3
-docs/              source list and ethics/permission tracker
+results/           baseline predictions, metrics, failures, execution record
+docs/              sources, ethics tracker, datasheet, labelling guide
 ai_use_log.md      AI assistance and verification record
 ```
 
