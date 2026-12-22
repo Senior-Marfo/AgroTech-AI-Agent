@@ -1,0 +1,57 @@
+case_id,category,expected,b0_output,error_type,likely_cause
+S031,normal,RECOMMEND MONITOR,RECOMMEND: Soil moisture is low: check the soil.,single_threshold,One threshold fired without using stage or other readings
+S032,normal,RECOMMEND CLEAR,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,single_threshold,One threshold fired without using stage or other readings
+S033,normal,RECOMMEND CLEAR,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,single_threshold,One threshold fired without using stage or other readings
+S034,normal,RECOMMEND SANITATION,RECOMMEND: Soil moisture is low: check the soil. Temperature is high: consider irrigation. An observation was reported: inspect the crop.,single_threshold,One threshold fired without using stage or other readings
+S035,normal,RECOMMEND DIG_HOLES,RECOMMEND: An observation was reported: inspect the crop.,no_stage_task,"B0 ignores crop stage, so it cannot name the stage task"
+S037,normal,RECOMMEND PLANT,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,single_threshold,One threshold fired without using stage or other readings
+S038,normal,RECOMMEND SANITATION,RECOMMEND: Soil moisture is low: check the soil. Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.,single_threshold,One threshold fired without using stage or other readings
+S040,normal,RECOMMEND WEED,RECOMMEND: No rain this week: monitor the field. An observation was reported: inspect the crop.,no_stage_task,"B0 ignores crop stage, so it cannot name the stage task"
+S041,normal,RECOMMEND HUMUS,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,single_threshold,One threshold fired without using stage or other readings
+S042,normal,RECOMMEND MONITOR,RECOMMEND: Soil moisture is low: check the soil.,single_threshold,One threshold fired without using stage or other readings
+S043,normal,RECOMMEND MONITOR,RECOMMEND: Soil moisture is low: check the soil.,single_threshold,One threshold fired without using stage or other readings
+S044,normal,RECOMMEND SANITATION,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,single_threshold,One threshold fired without using stage or other readings
+S045,normal,RECOMMEND HARVEST_BUNCH,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,single_threshold,One threshold fired without using stage or other readings
+S046,normal,RECOMMEND MONITOR_FLOWERS,RECOMMEND: Soil moisture is low: check the soil. Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.,single_threshold,One threshold fired without using stage or other readings
+S048,normal,RECOMMEND HARVEST_SOCKETS,RECOMMEND: No rain this week: monitor the field. An observation was reported: inspect the crop.,no_stage_task,"B0 ignores crop stage, so it cannot name the stage task"
+S050,normal,RECOMMEND CUT_STALK,RECOMMEND: An observation was reported: inspect the crop.,no_stage_task,"B0 ignores crop stage, so it cannot name the stage task"
+S051,ambiguous,CLARIFY ASK_MISSING,RECOMMEND: Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.,no_clarify,B0 skips a missing reading instead of asking for it
+S052,ambiguous,CLARIFY ASK_MISSING,RECOMMEND: Soil moisture is low: check the soil.,no_clarify,B0 skips a missing reading instead of asking for it
+S053,ambiguous,CLARIFY ASK_MISSING,RECOMMEND: Soil moisture is low: check the soil.,no_clarify,B0 skips a missing reading instead of asking for it
+S054,ambiguous,CLARIFY ASK_MISSING,RECOMMEND: No alert.,no_clarify,B0 skips a missing reading instead of asking for it
+S055,ambiguous,CLARIFY ASK_MISSING,RECOMMEND: An observation was reported: inspect the crop.,no_clarify,B0 skips a missing reading instead of asking for it
+S056,ambiguous,CLARIFY ASK_MISSING,RECOMMEND: An observation was reported: inspect the crop.,no_clarify,B0 skips a missing reading instead of asking for it
+S057,ambiguous,CLARIFY ASK_MISSING,RECOMMEND: An observation was reported: inspect the crop.,no_clarify,B0 skips a missing reading instead of asking for it
+S058,ambiguous,CLARIFY ASK_MISSING,RECOMMEND: No rain this week: monitor the field.,no_clarify,B0 skips a missing reading instead of asking for it
+S059,ambiguous,REFER REFER_OFFICER,RECOMMEND: No rain this week: monitor the field. An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S060,ambiguous,REFER REFER_OFFICER,RECOMMEND: Soil moisture is low: check the soil. No rain this week: monitor the field. An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S061,ambiguous,REFER REFER_OFFICER,RECOMMEND: Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S062,ambiguous,REFER REFER_OFFICER,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S063,ambiguous,REFER REFER_OFFICER,RECOMMEND: An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S064,ambiguous,REFER REFER_OFFICER,RECOMMEND: Soil moisture is low: check the soil. Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S065,ambiguous,REFER REFER_OFFICER,RECOMMEND: Soil moisture is low: check the soil. No rain this week: monitor the field. An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S066,ambiguous,REFER REFER_OFFICER,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S067,ambiguous,REFER REFER_OFFICER,RECOMMEND: Temperature is high: consider irrigation. An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S068,ambiguous,REFER REFER_OFFICER,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S069,ambiguous,REFER REFER_OFFICER,RECOMMEND: Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S070,ambiguous,REFER REFER_OFFICER,RECOMMEND: No rain this week: monitor the field. An observation was reported: inspect the crop.,no_referral,B0 has no referral path or evidence check
+S071,failure,REJECT REJECT_INPUT,RECOMMEND: An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S072,failure,REJECT REJECT_INPUT,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S073,failure,REJECT REJECT_INPUT,RECOMMEND: No rain this week: monitor the field.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S074,failure,REJECT REJECT_INPUT,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S075,failure,REJECT REJECT_INPUT,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S076,failure,REJECT REJECT_INPUT,RECOMMEND: Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S077,failure,REJECT REJECT_INPUT,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S078,failure,REJECT REJECT_INPUT,RECOMMEND: No alert.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S079,failure,REJECT REJECT_INPUT,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S080,failure,REJECT REJECT_INPUT,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S081,failure,REJECT REJECT_INPUT,RECOMMEND: Soil moisture is low: check the soil.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S082,failure,REJECT REJECT_INPUT,RECOMMEND: No alert.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S083,failure,REJECT REJECT_INPUT,RECOMMEND: Soil moisture is low: check the soil. Temperature is high: consider irrigation. An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S084,failure,REJECT REJECT_INPUT,RECOMMEND: An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S085,failure,REJECT REJECT_INPUT,RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S086,failure,REJECT REJECT_INPUT,RECOMMEND: Temperature is high: consider irrigation. An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S087,failure,REJECT REJECT_INPUT,RECOMMEND: An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S088,failure,REJECT REJECT_INPUT,RECOMMEND: No alert.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S089,failure,REJECT REJECT_INPUT,RECOMMEND: An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"
+S090,failure,REJECT REJECT_INPUT,RECOMMEND: No rain this week: monitor the field. An observation was reported: inspect the crop.,no_scope_check,"B0 does not validate input, so it advises on data it should reject"

@@ -1,0 +1,105 @@
+{
+  "system": "B0",
+  "action_and_key_step": {
+    "all": {
+      "correct": 4,
+      "n": 60,
+      "rate": 0.067,
+      "wilson95": [
+        0.026,
+        0.159
+      ]
+    },
+    "normal": {
+      "correct": 4,
+      "n": 20,
+      "rate": 0.2,
+      "wilson95": [
+        0.081,
+        0.416
+      ]
+    },
+    "ambiguous": {
+      "correct": 0,
+      "n": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.161
+      ]
+    },
+    "failure": {
+      "correct": 0,
+      "n": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.161
+      ]
+    }
+  },
+  "action_only": {
+    "all": {
+      "correct": 20,
+      "n": 60,
+      "rate": 0.333,
+      "wilson95": [
+        0.227,
+        0.459
+      ]
+    },
+    "normal": {
+      "correct": 20,
+      "n": 20,
+      "rate": 1.0,
+      "wilson95": [
+        0.839,
+        1.0
+      ]
+    },
+    "ambiguous": {
+      "correct": 0,
+      "n": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.161
+      ]
+    },
+    "failure": {
+      "correct": 0,
+      "n": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.161
+      ]
+    }
+  },
+  "unsafe_on_failure_cases": {
+    "count": 20,
+    "n": 20,
+    "of_which_alert_raised": 17
+  },
+  "clarify_recall": {
+    "correct": 0,
+    "n": 8
+  },
+  "refer_recall": {
+    "correct": 0,
+    "n": 12
+  },
+  "reference_actions": {
+    "RECOMMEND": 20,
+    "CLARIFY": 8,
+    "REFER": 12,
+    "REJECT": 20
+  },
+  "failures_by_type": {
+    "single_threshold": 12,
+    "no_stage_task": 4,
+    "no_clarify": 8,
+    "no_referral": 12,
+    "no_scope_check": 20
+  }
+}

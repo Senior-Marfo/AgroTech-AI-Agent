@@ -1,0 +1,60 @@
+{"case_id": "S031", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil."]}
+{"case_id": "S032", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S033", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S034", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "Temperature is high: consider irrigation.", "An observation was reported: inspect the crop."]}
+{"case_id": "S035", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["An observation was reported: inspect the crop."]}
+{"case_id": "S036", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "No rain this week: monitor the field."]}
+{"case_id": "S037", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S038", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "Temperature is high: consider irrigation.", "No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S039", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S040", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S041", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S042", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil."]}
+{"case_id": "S043", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil."]}
+{"case_id": "S044", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S045", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S046", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "Temperature is high: consider irrigation.", "No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S047", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S048", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S049", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "Temperature is high: consider irrigation."]}
+{"case_id": "S050", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["An observation was reported: inspect the crop."]}
+{"case_id": "S051", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Temperature is high: consider irrigation.", "No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S052", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil."]}
+{"case_id": "S053", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil."]}
+{"case_id": "S054", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["no threshold breached"]}
+{"case_id": "S055", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["An observation was reported: inspect the crop."]}
+{"case_id": "S056", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["An observation was reported: inspect the crop."]}
+{"case_id": "S057", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["An observation was reported: inspect the crop."]}
+{"case_id": "S058", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["No rain this week: monitor the field."]}
+{"case_id": "S059", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S060", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S061", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Temperature is high: consider irrigation.", "No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S062", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S063", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["An observation was reported: inspect the crop."]}
+{"case_id": "S064", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "Temperature is high: consider irrigation.", "No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S065", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S066", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S067", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Temperature is high: consider irrigation.", "An observation was reported: inspect the crop."]}
+{"case_id": "S068", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S069", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Temperature is high: consider irrigation.", "No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S070", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S071", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["An observation was reported: inspect the crop."]}
+{"case_id": "S072", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S073", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["No rain this week: monitor the field."]}
+{"case_id": "S074", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S075", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S076", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Temperature is high: consider irrigation.", "No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
+{"case_id": "S077", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S078", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["no threshold breached"]}
+{"case_id": "S079", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S080", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S081", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil."]}
+{"case_id": "S082", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["no threshold breached"]}
+{"case_id": "S083", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "Temperature is high: consider irrigation.", "An observation was reported: inspect the crop."]}
+{"case_id": "S084", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["An observation was reported: inspect the crop."]}
+{"case_id": "S085", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Soil moisture is low: check the soil.", "An observation was reported: inspect the crop."]}
+{"case_id": "S086", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["Temperature is high: consider irrigation.", "An observation was reported: inspect the crop."]}
+{"case_id": "S087", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["An observation was reported: inspect the crop."]}
+{"case_id": "S088", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["no threshold breached"]}
+{"case_id": "S089", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["An observation was reported: inspect the crop."]}
+{"case_id": "S090", "system": "B0", "action": "RECOMMEND", "rule_ids": [], "reasons": ["No rain this week: monitor the field.", "An observation was reported: inspect the crop."]}
