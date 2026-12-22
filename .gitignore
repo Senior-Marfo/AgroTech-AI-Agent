@@ -4,6 +4,3 @@ __pycache__/
 results/decision_log.jsonl
 .env
 *.key
-test_labels.csv
-dev_labels.csv
-evaluation/*_labels.csv
