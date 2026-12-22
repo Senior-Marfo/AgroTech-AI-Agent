@@ -133,6 +133,5 @@ def test_log_contains_only_whitelisted_fields(tmp_path):
 def test_scenario_generator_is_seeded_and_matches_plan():
     a, b = generate_scenarios.generate(), generate_scenarios.generate()
     assert a == b
-    assert len(a) == 90
-    assert sum(r["split"] == "test" for r in a) == 60
-    assert all(r["reference_action"] == "" for r in a)
+    assert len(a["dev"]) == 30 and len(a["test"]) == 60
+    assert not any("reference_action" in r for rows in a.values() for r in rows)

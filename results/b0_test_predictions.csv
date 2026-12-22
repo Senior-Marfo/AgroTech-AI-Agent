@@ -1,0 +1,61 @@
+case_id,action,message
+S031,RECOMMEND,Soil moisture is low: check the soil.
+S032,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S033,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S034,RECOMMEND,Soil moisture is low: check the soil. Temperature is high: consider irrigation. An observation was reported: inspect the crop.
+S035,RECOMMEND,An observation was reported: inspect the crop.
+S036,RECOMMEND,Soil moisture is low: check the soil. No rain this week: monitor the field.
+S037,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S038,RECOMMEND,Soil moisture is low: check the soil. Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.
+S039,RECOMMEND,Soil moisture is low: check the soil. No rain this week: monitor the field. An observation was reported: inspect the crop.
+S040,RECOMMEND,No rain this week: monitor the field. An observation was reported: inspect the crop.
+S041,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S042,RECOMMEND,Soil moisture is low: check the soil.
+S043,RECOMMEND,Soil moisture is low: check the soil.
+S044,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S045,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S046,RECOMMEND,Soil moisture is low: check the soil. Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.
+S047,RECOMMEND,Soil moisture is low: check the soil. No rain this week: monitor the field. An observation was reported: inspect the crop.
+S048,RECOMMEND,No rain this week: monitor the field. An observation was reported: inspect the crop.
+S049,RECOMMEND,Soil moisture is low: check the soil. Temperature is high: consider irrigation.
+S050,RECOMMEND,An observation was reported: inspect the crop.
+S051,RECOMMEND,Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.
+S052,RECOMMEND,Soil moisture is low: check the soil.
+S053,RECOMMEND,Soil moisture is low: check the soil.
+S054,RECOMMEND,No alert.
+S055,RECOMMEND,An observation was reported: inspect the crop.
+S056,RECOMMEND,An observation was reported: inspect the crop.
+S057,RECOMMEND,An observation was reported: inspect the crop.
+S058,RECOMMEND,No rain this week: monitor the field.
+S059,RECOMMEND,No rain this week: monitor the field. An observation was reported: inspect the crop.
+S060,RECOMMEND,Soil moisture is low: check the soil. No rain this week: monitor the field. An observation was reported: inspect the crop.
+S061,RECOMMEND,Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.
+S062,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S063,RECOMMEND,An observation was reported: inspect the crop.
+S064,RECOMMEND,Soil moisture is low: check the soil. Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.
+S065,RECOMMEND,Soil moisture is low: check the soil. No rain this week: monitor the field. An observation was reported: inspect the crop.
+S066,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S067,RECOMMEND,Temperature is high: consider irrigation. An observation was reported: inspect the crop.
+S068,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S069,RECOMMEND,Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.
+S070,RECOMMEND,No rain this week: monitor the field. An observation was reported: inspect the crop.
+S071,RECOMMEND,An observation was reported: inspect the crop.
+S072,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S073,RECOMMEND,No rain this week: monitor the field.
+S074,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S075,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S076,RECOMMEND,Temperature is high: consider irrigation. No rain this week: monitor the field. An observation was reported: inspect the crop.
+S077,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S078,RECOMMEND,No alert.
+S079,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S080,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S081,RECOMMEND,Soil moisture is low: check the soil.
+S082,RECOMMEND,No alert.
+S083,RECOMMEND,Soil moisture is low: check the soil. Temperature is high: consider irrigation. An observation was reported: inspect the crop.
+S084,RECOMMEND,An observation was reported: inspect the crop.
+S085,RECOMMEND,Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+S086,RECOMMEND,Temperature is high: consider irrigation. An observation was reported: inspect the crop.
+S087,RECOMMEND,An observation was reported: inspect the crop.
+S088,RECOMMEND,No alert.
+S089,RECOMMEND,An observation was reported: inspect the crop.
+S090,RECOMMEND,No rain this week: monitor the field. An observation was reported: inspect the crop.

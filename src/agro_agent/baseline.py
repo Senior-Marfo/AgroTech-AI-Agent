@@ -4,15 +4,17 @@ Each reading is compared with one fixed threshold; every breach raises a general
 The crop stage is ignored. There is no CLARIFY or REFER, and input is not validated
 (missing values simply raise no alert).
 
-The cut-offs below are the illustrative values from the Milestone 1 pitch. They are NOT
-yet sourced and must be replaced by sourced values and frozen before the test set is opened.
+Cut-offs (fixed for Milestone 3, before the test set was generated):
+- available soil water below 65 %: FAO banana page, depletion should not exceed 35 % (p = 0.35).
+- temperature above 38 C: FAO banana page, upper limit for adequate growth.
+Both are banana figures used as a proxy for plantain.
 """
 from .decision import RECOMMEND, Decision
 from .schema import Observation
 
 THRESHOLDS = {
-    "low_soil_moisture_pct": 20.0,  # illustrative (M1), unsourced
-    "high_temperature_c": 34.0,  # illustrative (M1), unsourced
+    "low_soil_moisture_pct": 65.0,  # FAO banana: depletion <= 35 %
+    "high_temperature_c": 38.0,  # FAO banana: maximum for adequate growth
 }
 
 

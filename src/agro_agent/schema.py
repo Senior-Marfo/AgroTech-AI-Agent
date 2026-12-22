@@ -1,6 +1,7 @@
 """Input schema and validation for the plantain advisory agent.
 
 Inputs are fixed choices or bounded numbers; free text is not accepted.
+soil_moisture_pct is the percentage of plant-available soil water remaining (100 = field capacity).
 Bounds below are plausibility checks for malformed data, not agronomic thresholds.
 """
 from dataclasses import dataclass

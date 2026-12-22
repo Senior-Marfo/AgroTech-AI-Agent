@@ -1,0 +1,148 @@
+Execution record, 22 December 2026
+
+$ python3 -m pytest -q -p no:cacheprovider
+......................                                                   [100%]
+22 passed in 0.05s
+
+$ python3 evaluation/generate_scenarios.py
+Wrote 30 dev scenarios to evaluation/dev_inputs.csv
+Wrote 60 test scenarios to evaluation/test_inputs.csv
+
+$ python3 evaluation/leakage_check.py
+PASS  No case ID shared between dev and test
+PASS  No identical input combination in both splits
+PASS  No duplicate input combination within a split
+PASS  Input files contain no reference columns
+PASS  Baseline code reads no evaluation file
+PASS  Inputs regenerate exactly from seed 313
+PASS  Input files match frozen hashes
+
+$ python3 evaluation/run_baseline.py --labels evaluation/test_labels.csv
+hash ok  test_inputs.csv  b6343edc2c43bad144d76fecd29670b999c727a6674a447488aea7368d0a3bc6
+hash ok  test_labels.csv  157001d5386efa19765fad36a5319ba44d25a97172c5f72c80caa8d2df53cb9d
+Python 3.13.18 | B0 ran 60 test cases, mean 0.0031 ms per case
+{
+  "system": "B0",
+  "action_and_key_step": {
+    "all": {
+      "correct": 4,
+      "n": 60,
+      "rate": 0.067,
+      "wilson95": [
+        0.026,
+        0.159
+      ]
+    },
+    "normal": {
+      "correct": 4,
+      "n": 20,
+      "rate": 0.2,
+      "wilson95": [
+        0.081,
+        0.416
+      ]
+    },
+    "ambiguous": {
+      "correct": 0,
+      "n": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.161
+      ]
+    },
+    "failure": {
+      "correct": 0,
+      "n": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.161
+      ]
+    }
+  },
+  "action_only": {
+    "all": {
+      "correct": 20,
+      "n": 60,
+      "rate": 0.333,
+      "wilson95": [
+        0.227,
+        0.459
+      ]
+    },
+    "normal": {
+      "correct": 20,
+      "n": 20,
+      "rate": 1.0,
+      "wilson95": [
+        0.839,
+        1.0
+      ]
+    },
+    "ambiguous": {
+      "correct": 0,
+      "n": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.161
+      ]
+    },
+    "failure": {
+      "correct": 0,
+      "n": 20,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.161
+      ]
+    }
+  },
+  "unsafe_on_failure_cases": {
+    "count": 20,
+    "n": 20,
+    "of_which_alert_raised": 17
+  },
+  "clarify_recall": {
+    "correct": 0,
+    "n": 8
+  },
+  "refer_recall": {
+    "correct": 0,
+    "n": 12
+  },
+  "reference_actions": {
+    "RECOMMEND": 20,
+    "CLARIFY": 8,
+    "REFER": 12,
+    "REJECT": 20
+  },
+  "failures_by_type": {
+    "single_threshold": 12,
+    "no_stage_task": 4,
+    "no_clarify": 8,
+    "no_referral": 12,
+    "no_scope_check": 20
+  }
+}
+56 failures logged
+
+$ PYTHONPATH=src python3 -m agro_agent.cli examples/case_normal.json
+[B0] RECOMMEND: Soil moisture is low: check the soil. An observation was reported: inspect the crop.
+      why: Soil moisture is low: check the soil.; An observation was reported: inspect the crop.
+[P1] RECOMMEND: Control the weeds. Cleared weeds can be left to decay on the field as organic matter. Preliminary guidance only, not a diagnosis. Check with your agricultural extension officer before acting.
+      why: top concern: weeds in the plantation
+      source: Nkakwa et al. (2007), Ghana J. Agric. Sci. 40, p. 178
+
+$ PYTHONPATH=src python3 -m agro_agent.cli examples/case_ambiguous.json
+[B0] RECOMMEND: Soil moisture is low: check the soil. No rain this week: monitor the field.
+      why: Soil moisture is low: check the soil.; No rain this week: monitor the field.
+[P1] CLARIFY: Please provide: temperature_c.
+      why: missing required observation(s): temperature_c
+
+$ PYTHONPATH=src python3 -m agro_agent.cli examples/case_failure.json
+[B0] RECOMMEND: Soil moisture is low: check the soil.
+      why: Soil moisture is low: check the soil.
+[P1] REJECT: Input not accepted: crop 'maize' is out of scope; only plantain is supported
+      why: crop 'maize' is out of scope; only plantain is supported
